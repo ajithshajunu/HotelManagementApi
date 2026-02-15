@@ -1,0 +1,28 @@
+<h2 class="page-title">Guest Reservations</h2>
+
+<div class="card-container">
+
+  <div class="hotel-card" *ngFor="let r of ReservationInfo">
+    <div class="card-header">
+      <h3>{{ r.guestName }}</h3>
+      <span class="room-type">{{ r.roomType }}</span>
+    </div>
+
+    <div class="card-body">
+      <p><strong>Mobile:</strong> {{ r.mobileNumber }}</p>
+      <p><strong>Guests:</strong> {{ r.totalGuests }}</p>
+      <p><strong>Check-in:</strong> {{ r.checkInDate | date:'mediumDate' }}</p>
+      <p><strong>Check-out:</strong> {{ r.checkOutDate | date:'mediumDate' }}</p>
+    </div>
+
+    <div class="card-footer">
+      <button class="edit-btn" (click)="OnEdit(r.id)">Edit</button>
+      <button class="delete-btn" (click)="OnDelete(r.id)">Delete</button>
+    </div>
+  </div>
+
+</div>
+
+<p class="empty" *ngIf="ReservationInfo.length === 0">
+  No reservations available
+</p>

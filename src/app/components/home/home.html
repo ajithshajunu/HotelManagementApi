@@ -1,0 +1,20 @@
+<div class="parent-containerhome">
+  <div class="childcont">
+
+    <div class="child1">
+      <h1 class="royal-title">Royal Stay</h1>
+      <p>Experience luxury like never before with elegant rooms, premium comfort, and exceptional service crafted to make every stay unforgettable</p>
+      <button (click)="goToForm()">Reserve Now</button>
+    </div>
+
+    <div class="child2">
+      <div
+        class="carousel-track"
+        [style.transform]="'translateX(-' + currentIndex * 500 + 'px)'"
+      >
+        <img *ngFor="let img of images" [src]="img" />
+      </div>
+    </div>
+
+  </div>
+</div>

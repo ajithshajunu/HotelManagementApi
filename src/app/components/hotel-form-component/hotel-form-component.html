@@ -1,0 +1,66 @@
+<div class="hotel-form-wrapper">
+
+  <div class="image-container">
+    <img src="https://media.istockphoto.com/id/1448506100/photo/male-hotel-receptionist-assisting-female-guest.jpg?s=612x612&w=0&k=20&c=xXJn95XgzSA4_LgGczr7ce-FnpcWXwYIr-fGH9yN_z0=" alt="Hotel Couple"/> 
+    <!-- <img src="https://media.istockphoto.com/id/146765403/photo/a-luxurious-florida-beach-hotel-during-sunrise.jpg?s=612x612&w=0&k=20&c=pxw9Q78KbvqV6_pS_C-v_m6S_WQjKWLBSdqgRtqMUUg="/> -->
+
+</div>
+
+  <div class="form-container">
+    <form [formGroup]="HotelForm" (ngSubmit)="onSubmit()" class="hotel-form">
+
+      <!-- Guest Name -->
+      <div class="form-group">
+        <label for="guestName">Guest Name</label>
+        <input id="guestName" type="text" formControlName="guestName" placeholder="Enter guest name" />
+      </div>
+
+      <!-- Mobile Number -->
+      <div class="form-group">
+        <label for="mobileNumber">Mobile Number</label>
+        <input id="mobileNumber" type="text" formControlName="mobileNumber" placeholder="Enter mobile number" />
+      </div>
+
+      <!-- Total Guests Dropdown -->
+      <div class="form-group">
+        <label for="totalGuests">Total Guests</label>
+        <select id="totalGuests" formControlName="totalGuests">
+          <option [ngValue]="1">1</option>
+          <option [ngValue]="2">2</option>
+          <option [ngValue]="3">3</option>
+          <option [ngValue]="4">4</option>
+        </select>
+      </div>
+
+      <!-- Room Type Dropdown -->
+      <div class="form-group">
+        <label for="roomType">Room Type</label>
+        <select id="roomType" formControlName="roomType">
+          <option value="Single">Single</option>
+          <option value="Deluxe">Deluxe</option>
+          <option value="Premium">Premium</option>
+          <option value="Suite">Suite</option>
+        </select>
+      </div>
+
+      <!-- Check-in Date -->
+      <div class="form-group">
+        <label for="checkInDate">Check-in Date</label>
+        <input id="checkInDate" type="date" formControlName="checkInDate" />
+      </div>
+
+      <!-- Check-out Date -->
+      <div class="form-group">
+        <label for="checkOutDate">Check-out Date</label>
+        <input id="checkOutDate" type="date" formControlName="checkOutDate" />
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="submit-btn">
+  {{ guestId === null ? 'Add User' : 'Update User' }}
+</button>
+
+    </form>
+  </div>
+
+</div>

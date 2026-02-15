@@ -1,0 +1,163 @@
+/* ==========================
+   PAGE TITLE
+========================== */
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #222222; /* deep charcoal */
+  margin-bottom: 24px;
+  text-align: center;
+  letter-spacing: 0.5px;
+  font-family: 'sans-serif';
+}
+
+/* ==========================
+   CARD CONTAINER - FLEX WRAP
+========================== */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  background: #f8f8f9; /* very light gray for luxury feel */
+  padding: 32px 0;
+}
+
+/* ==========================
+   HOTEL CARD - SMALL & PREMIUM
+========================== */
+.hotel-card {
+  background: #ffffff; /* crisp white */
+  border-radius: 18px;
+  width: 220px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.07), 0 2px 6px rgba(0,0,0,0.04);
+  transition: all 0.3s ease;
+}
+
+.hotel-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0,0,0,0.15), 0 6px 12px rgba(0,0,0,0.08);
+}
+
+/* ==========================
+   CARD HEADER
+========================== */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 10px;
+  margin-bottom: 8px;
+}
+
+.card-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1c1c1c; /* rich charcoal */
+  margin: 0;
+}
+
+/* ==========================
+   ROOM TYPE BADGE
+========================== */
+.room-type {
+  background: #bfa24b; /* luxurious muted gold */
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 14px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+/* ==========================
+   CARD BODY
+========================== */
+.card-body {
+  font-size: 13px;
+  color: #4a4a4a; /* dark gray for elegance */
+  line-height: 1.4;
+}
+
+.card-body p {
+  margin: 6px 0;
+}
+
+/* ==========================
+   DATES
+========================== */
+.dates {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 12px;
+  color: #777777; /* muted gray for subtlety */
+  font-weight: 500;
+}
+
+/* ==========================
+   CARD FOOTER
+========================== */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  gap: 8px;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+/* EDIT BUTTON */
+.edit-btn {
+  background: #2a3f6e; /* deep navy - classy & professional */
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(42,63,110,0.4);
+}
+
+.edit-btn:hover {
+  background: #1c2a4b;
+  transform: translateY(-2px);
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  background: #a63d3d; /* muted wine red - luxurious tone */
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(166,61,61,0.4);
+}
+
+.delete-btn:hover {
+  background: #7f2f2f;
+  transform: translateY(-2px);
+}
+
+/* ==========================
+   EMPTY STATE
+========================== */
+.empty {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 16px;
+  color: #888888; /* classy muted gray */
+  font-weight: 500;
+}

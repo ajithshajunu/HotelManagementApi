@@ -1,0 +1,74 @@
+/* Header */
+.header {
+  width: 100%;
+  background: linear-gradient(90deg, #ffffff, #f9f9f9);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Navbar */
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 16px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Brand */
+.brand-name {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: #111827;
+}
+
+/* Nav list */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Links */
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  color: #374151;
+  padding: 6px 0;
+  transition: all 0.3s ease;
+}
+
+/* Hover underline */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #c9a24d; /* gold */
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #c9a24d;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* ACTIVE route */
+.nav-links a.active {
+  color: #c9a24d;
+  font-weight: 600;
+}
+
+.nav-links a.active::after {
+  width: 100%;
+}

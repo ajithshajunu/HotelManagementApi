@@ -1,0 +1,98 @@
+.parent-containerhome {
+  height: calc(100vh - 70px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.childcont {
+  display: flex;
+  width: 90%;
+  gap: 40px;
+  align-items: center;
+}
+
+.child1 {
+  flex: 1;
+}
+
+.child2 {
+  width: 500px;          /* 🔥 FIXED WIDTH */
+  height: 300px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* SLIDER */
+.carousel-track {
+  display: flex;
+  transition: transform 0.8s ease-in-out;
+}
+
+/* IMAGE */
+.carousel-track img {
+  width: 500px;          /* 🔥 MUST MATCH child2 */
+  height: 300px;
+  object-fit: cover;
+  flex-shrink: 0;        /* 🔥 MOST IMPORTANT */
+}
+.child1 {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.child1 h1 {
+  font-size: 52px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.child1 p {
+  font-size: 18px;
+  color: #475569;
+  margin-bottom: 30px;
+  max-width: 420px;
+  line-height: 1.6;
+}
+
+.child1 button {
+  padding: 14px 36px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+  transition: all 0.3s ease;
+}
+
+.child1 button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.5);
+}
+.royal-title {
+  font-family: 'Playfair Display', serif; /* Royal serif font */
+  font-size: 56px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #8b6b2e; /* Royal gold */
+  margin-bottom: 10px;
+  position: relative;
+}
+
+/* Decorative line under title */
+.royal-title::after {
+  content: "";
+  width: 120px;
+  height: 3px;
+  background: linear-gradient(to right, #d4af37, #8b6b2e);
+  display: block;
+  margin-top: 12px;
+}
