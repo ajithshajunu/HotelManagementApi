@@ -51,12 +51,12 @@
   bottom: -4px;
   width: 0;
   height: 2px;
-  background: #c9a24d; /* gold */
+  background: #47d88d; /* gold */
   transition: width 0.3s ease;
 }
 
 .nav-links a:hover {
-  color: #c9a24d;
+  color: #bc7b27;
 }
 
 .nav-links a:hover::after {
@@ -65,7 +65,7 @@
 
 /* ACTIVE route */
 .nav-links a.active {
-  color: #c9a24d;
+  color: #4dc974;
   font-weight: 600;
 }
 

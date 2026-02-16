@@ -7,7 +7,7 @@ import { BehaviorSubject, Observable } from 'rxjs';
 })
 export class HotelService {
   
-apiUrl='https://localhost:44322/api/Hotel'
+apiUrl='https://localhost:44363/api/Hotel'
  isEditMode = false;
  editGuestId: number | null = null;
  private editModeSubject = new BehaviorSubject<boolean>(false);
